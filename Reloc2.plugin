@@ -1,0 +1,12 @@
+#!name = Reloc2 定位改写
+#!desc = Apple 网络定位域名分流到 Reloc2 服务（CVE-2026-114015）。安装后策略选 RELOC-Revived 代理链；选点页为服务端 Tailscale IP 的 8464 端口，见 README。
+#!author = AAROUZ
+#!homepage = https://github.com/Reukix/Reloc2
+#!tag = 定位,工具
+
+[Rule]
+DOMAIN,gs-loc.apple.com,PROXY
+DOMAIN,gs-loc-cn.apple.com,PROXY
+DOMAIN,gsp-ssl.ls.apple.com,PROXY
+DOMAIN,bluedot.is.autonavi.com,PROXY
+DOMAIN,bluedot.is.autonavi.com.gds.alibabadns.com,PROXY
